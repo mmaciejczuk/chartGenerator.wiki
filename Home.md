@@ -1,5 +1,5 @@
-JSON SERVER
-Odpalenie json-server:
-**json-server --watch data.json**
-Odpalenie kolejnej instancji na innym porcie:
+JSON SERVER </br>
+Odpalenie json-server: </br>
+**json-server --watch data.json** </br>
+Odpalenie kolejnej instancji na innym porcie:</br>
 **json-server -p 4000 alerts.json**
